@@ -1,0 +1,18 @@
+# Python 캐시 파일
+__pycache__/
+*.py[cod]
+
+# 가상환경
+.venv/
+venv/
+
+# 환경변수 및 비밀번호
+.env
+.env.*
+
+# Jupyter Notebook 체크포인트
+.ipynb_checkpoints/
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
